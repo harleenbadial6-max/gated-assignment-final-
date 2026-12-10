@@ -1,0 +1,313 @@
+
+
+@font-face{
+    font-family:"Balthazar Regular";
+    src: url(Fonts/Balthazar-Regular.ttf);
+}
+
+@font-face{
+    font-family:"Urbanist";
+    src:url(Fonts/Urbanist-Italic-VariableFont_wght.ttf);
+}
+
+@font-face{
+    font-family:"Google Sans";
+    src: url(Fonts/GoogleSansFlex-VariableFont_ROND\,opsz\,slnt\,wdth\,wght.ttf);
+}
+
+@font-face{
+    font-family:"Syne Bold";
+    src: url(Fonts/Syne-Bold.otf);
+}
+
+
+header{
+    background-color:#49372F;
+    color: white;
+    border: 3px white;
+}
+
+header h1{
+    font-family:"Balthazar Regular",serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    margin: 30px 0 15px ;
+
+}
+
+.slogan{
+    font-family:"Urbanist", sans-serif;
+    text-align: center;
+    font-size:1.5em;
+    font-weight:bold;
+}
+
+/*navigation is inside header*/
+
+nav ul {
+    list-style-type: none;
+    padding-left: 0;
+    font-family:"Google Sans", sans-serif;
+}
+nav li{
+    display: inline-block;
+    margin: 50px;
+    border: 2px black;
+}
+nav a:link{
+    display:block;
+    padding: 5px 20px;
+    text-decoration: none;
+    color:white;
+    background:#B5B5B5;
+}
+nav a:hover{
+    color:white;
+    background: #89917B;
+}
+
+body{
+    background-color:#FAF7F2;
+    font-family:"Google Sans",sans-serif;
+}
+
+main{
+    background:#89917B;
+}
+
+.Price{
+    color: navy;
+    font-size:1.8rem;
+}
+
+.promo-code{
+    font-style: italic;
+    color: red;
+}
+/*main picture and main details will be side by side*/
+
+.home-container{
+    border: 10px black;
+    background:#89917B;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2px;
+    align-items: center;
+}
+.image-container{
+    width: 100%;
+    height: auto;
+}
+
+/* The title is centered to imrpove readability and for organization*/
+
+main h2{
+    text-align: center;
+    font-family:"Syne Bold", sans-serif;
+    color: white;
+    font-size:1.25em;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.features-title{
+    text-align: center;
+    color: #FAF3E0;
+    font-size: 1.8rem;
+    padding-top: 25px;
+    font-family:"Syne Bold", sans-serif;
+}
+
+.product-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin:0 auto;
+    align-items:center;
+    padding: 20px;
+}
+
+.zoom-box{
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.zoom-box:hover img{
+    transform: scale(1.15);
+
+}
+
+.collage{
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 8px;
+}
+
+.collage td{
+    width: 50%;
+    padding: 0%;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.collage img{
+    width:100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 8px;
+    border:2px solid #49372F;
+    transition: transform 0.3s ease;
+    cursor: zoom-in;
+}
+
+.collage td:hover img{
+    transform: scale(1.65);
+}
+
+.product-info{
+    padding: 25px 30px;
+    border: 1px solid #5C3A21;
+    border-radius: 10px;
+    background-color:#E8E7E5 ;
+    
+}
+
+/* sets the background color for the order form*/
+
+fieldset{
+    background-color:#E9EDE4;
+    padding: 30px;
+    border-radius: 8px;
+    border: 5px solid black;
+    margin-top: 20px;
+}
+
+.form-title{
+    text-align:center;
+    font-family:"Syne Bold",sans-serif;
+    font-size: larger;
+}
+
+fieldset p{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 16px;
+    width: 100%;
+}
+
+fieldset label{
+    width: auto;
+    flex-shrink: 0;
+}
+
+fieldset input[type="text"],
+fieldset input[type="tel"],
+fieldset input[type="email"],
+fieldset select{
+    width: 100%;
+    max-width: 520px;
+    padding: 9px 12px;
+    border-radius: 5px;
+    border: 1px solid #8c7a6b;
+    box-sizing: border-box;
+}
+
+
+.radio-group{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+/* colors of shoes added in boxes to make them stand out and organization on elements better*/
+
+.radio-group label{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border:1px solid black;
+    background-color: #D8C5AE;
+    cursor:pointer;
+}
+
+.radio-group label:has(input[value="chestnut"]){
+    background-color: #B17446;
+}
+
+.radio-group label:has(input[value="black"]){
+    background-color: black;
+    color: white;
+}
+
+.radio-group label:has(input[value="sand"]){
+    background-color: #9F7F65;
+}
+
+.radio-group label:has(input[value="grey"]){
+    background-color:#AAA49F;
+}
+
+.radio-group label:has(input[value="muted mustard"]){
+    background-color: #F6E2B6;
+}
+
+.radio-group label:has(input[value="dusted cocoa"]){
+    background-color: #503D38;
+    color: white;
+}
+
+.radio-group label:has(input[value="portobello"]){
+    background-color: #917169;
+}
+
+.radio-group label:has(input[value="moonlight"]){
+    background-color:#DECDBE;
+}
+
+.radio-group label:has(input[value="dark peony"]){
+    background-color:#E789B3;
+}
+
+
+
+/*submit button different color to stand out and make more noticeable*/
+
+.submit-btn{
+    background-color:black;
+    color: white;
+    border-radius: 6px;
+    padding: 10px 18px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.submit-btn:hover{
+    background-color: blue;
+}
+
+footer{
+    background-color:#49372F;
+    color: white;
+    text-align:center;
+    padding: 20px;
+    margin-top: 40px;
+    border: 3px black;
+}
+
+.footer-bottom{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
